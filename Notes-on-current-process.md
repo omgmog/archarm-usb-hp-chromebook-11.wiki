@@ -34,3 +34,5 @@ Now you should be in Arch Linux, booted from the USB...
 All fine until `fix-systemd.sh`, then the following
 - :white_circle: complaint about `archlinuxfr` database not being available, shouldn't affect anything as we're not using that repo at this point.
 
+## Installing to `/dev/mmcblk0`
+
