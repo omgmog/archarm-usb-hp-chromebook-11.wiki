@@ -20,6 +20,9 @@ I'm running through the process "as a new user" and noting any quirks, problems,
 7. `cd` to `/tmp`
 8. Download `install.sh`
 9. Install to `/dev/sda` with `sh install.sh /dev/sda`
+10. Go through process and follow instructions
+11. Make sure you've enabled booting from USB: `crossystem dev_boot_usb=1 dev_boot_signed_only=0`
+12. Reboot and boot from USB (`ctrl` + `u`)
 
 ## Installing to `/dev/sda`
 All fine until `fix-systemd.sh`, then the following
