@@ -35,4 +35,4 @@ All fine until `fix-systemd.sh`, then the following
 - :white_circle: complaint about `archlinuxfr` database not being available, shouldn't affect anything as we're not using that repo at this point.
 
 ## Installing to `/dev/mmcblk0`
-
+The method to install `parted` on Arch is different to chromeos, so using `dev_install` and `emerge` won't work.
