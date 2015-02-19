@@ -24,4 +24,4 @@ I'm running through the process "as a new user" and noting any quirks, problems,
 ## Installing to `/dev/sda`
 All fine until `fix-systemd.sh`, then the following
 - :white_circle: complaint about `archlinuxfr` database not being available, shouldn't affect anything as we're not using that repo at this point.
-- :red_circle: While downgrading `systemd` the system hangs and reboots after a while
+
