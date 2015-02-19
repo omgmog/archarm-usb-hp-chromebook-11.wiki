@@ -29,10 +29,3 @@ Now you should be in Arch Linux, booted from the USB...
 1. Connect to your wifi: `wifi-menu mlan0`
 2. Install `wget` and grab the `install.sh` if you don't already have it in `/`
 3. Install to emmc: `sh install.sh /dev/mmcblk0`
-
-## Installing to `/dev/sda`
-All fine until `fix-systemd.sh`, then the following
-- :white_circle: complaint about `archlinuxfr` database not being available, shouldn't affect anything as we're not using that repo at this point.
-
-## Installing to `/dev/mmcblk0`
-The method to install `parted` on Arch is different to chromeos, so using `dev_install` and `emerge` won't work.
