@@ -62,4 +62,8 @@ AUR is a great way to get new software that hasn't made it in to the main Arch r
 $ sudo pacman -S packer
 ```
 
-You can then use `packer` to search for and install packages from AUR
+You can then use `packer` to search for and install packages from AUR. If you're going to be installing packages from AUR you will need the `base-devel` and `git` packages installed too:
+
+```
+$ sudo pacman -S base-devel git
+```
