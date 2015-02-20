@@ -11,4 +11,10 @@ $ systemctl enable wicd
 $ reboot
 ```
 
-Now you will have a tray icon to select and connect to your wifi network.
+Now you will have a tray icon to select and connect to your wifi network. By default, it will have your wireless interface (mlan0) listed as a wired interface. You can change this in the preferences:
+
+```
+Network Interfaces
+Wireless interface: mlan0
+Wired interface: <blank>
+```
