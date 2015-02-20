@@ -47,3 +47,9 @@ Wireless interface: mlan0
 Wired interface: <blank>
 ```
 
+## Trackpad
+The trackpad should work nicely out of the box as we installed the necessary configuration files during the install. There are some settings you may want to change though, such as enabling 2-finger scrolling. You can do this in the following way:
+
+### System > Preferences > Mouse
+
+Go to the 'Touchpad' tab and change the settings as you like.
