@@ -53,3 +53,13 @@ The trackpad should work nicely out of the box as we installed the necessary con
 ### System > Preferences > Mouse
 
 Go to the 'Touchpad' tab and change the settings as you like.
+
+## Using extra packages from AUR
+
+AUR is a great way to get new software that hasn't made it in to the main Arch repositories. There are a bunch of helpful wrappers out there to make using AUR easy. I prefer `packer` because it uses the same syntax as `pacman`.
+
+```
+$ sudo pacman -S packer
+```
+
+You can then use `packer` to search for and install packages from AUR
