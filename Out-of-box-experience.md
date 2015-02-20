@@ -67,3 +67,13 @@ You can then use `packer` to search for and install packages from AUR. If you're
 ```
 $ sudo pacman -S base-devel git
 ```
+
+## Battery status
+
+To see how much battery you have left, you will need to install a GUI for this. I recommend `batti`:
+
+```
+$ packer -S batti
+```
+
+After it's installed, just launch `batti` from Applications > System Tools.
