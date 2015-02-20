@@ -76,4 +76,10 @@ To see how much battery you have left, you will need to install a GUI for this. 
 $ packer -S batti
 ```
 
-After it's installed, just launch `batti` from Applications > System Tools.
+After it's installed, just launch `batti` from the application menu.
+
+To make `batti` start when you login, go to:
+
+### System > Preferences > Startup Applications
+
+Add a new startup program, you'll just need to put `batti` for the command. Reboot and then `batti` should launch automatically when you log in.
