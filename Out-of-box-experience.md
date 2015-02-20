@@ -1,5 +1,33 @@
 This page is a simple guide for making things nice after you've got the basic Arch Linux installed
 
+## Adding a new super user
+
+It's recommended that you don't use the `root` user. Many applications will not work as root, and for good reason. You can add a new user with the following commands:
+```
+$ useradd -m <username>
+$ passwd <username>
+```
+
+When that's done, you can then install `sudo` and add this user to the sudoers list:
+```
+$ pacman -S sudo
+$ nano /etc/sudoers
+```
+
+Find the line below:
+```
+# %sudo ALL=(ALL) ALL
+```
+Remove the `#`:
+```
+%sudo ALL=(ALL) ALL
+```
+And lastly add your new user to the `sudo` group:
+```
+$ groupadd sudo
+$ gpasswd -a <username> sudo
+```
+Now you can log out of the `root` user and login as your new super user.
 
 ## Wifi
 
@@ -18,3 +46,4 @@ Network Interfaces
 Wireless interface: mlan0
 Wired interface: <blank>
 ```
+
