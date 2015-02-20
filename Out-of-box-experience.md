@@ -68,6 +68,37 @@ You can then use `packer` to search for and install packages from AUR. If you're
 $ sudo pacman -S base-devel git
 ```
 
+## A more Google-esque login screen
+
+I created a theme for `lightdm-webkit` that looks very Google-esque. You can read more about it [here](https://github.com/omgmog/lightdm-webkit-google)
+![](https://camo.githubusercontent.com/2e7691612074f90647f74c5142ed00f268b3decf/687474703a2f2f756b2e6f6d672e6c692f564537762f36393933383037342d626466362d343433642d626265622d3835663061396632663664652e706e67)
+
+Here's how you can install it:
+
+```
+$ packer -S lightdm-webkit-theme-google
+```
+
+This will install my theme and the `lightdm-webkit` greeter. Next you need to enable it:
+```
+$ sudo nano /etc/lightdm/lightdm.conf
+```
+Under `[SeatDefaults]` add a new line:
+```
+greeter-session=lightdm-webkit-greeter
+user-session=mate
+```
+That tells `lightdm` to use the `lightdm-webkit-greeter` to present a login screen, and to start `mate` after we log in. Now we need to tell `lightdm-webkit-greeter` to use my Google-esque theme:
+```
+$ sudo nano /etc/lightdm/lightdm-webkit-greeter.conf
+```
+Change `theme-name` to the new theme:
+```
+webkit-theme=lightdm-webkit-google
+```
+
+Then we're done. You can now reboot and see your new login screen. If you want to set a user picture, you need to make a `jpg` called `.face` in your home directory, lightdm will pick it up automatically.
+
 ## Battery status
 
 To see how much battery you have left, you will need to install a GUI for this. I recommend `batti`:
