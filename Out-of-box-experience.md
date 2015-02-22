@@ -47,6 +47,28 @@ Wireless interface: mlan0
 Wired interface: <blank>
 ```
 
+If you experience issues such as huge packet loss, or pages seeming to not load, you may need to disable the power management option for the wireless interface. First of all you will need to have `acpid` installed and enabled, then do the following:
+
+```
+$ sudo nano /etc/pm/power.d/wireless
+```
+
+Enter the following:
+```
+#!/bin/sh
+/sbin/iwconfig mlan0 power off
+```
+
+Then make this file executable
+```
+$ sudo chmod +x /etc/pm/power.d/wireless
+```
+
+Now, for good measure you can manually trigger this the first time, or just reboot.
+```
+$ sudo iwconfig mlan0 power off
+```
+
 ## Trackpad
 The trackpad should work nicely out of the box as we installed the necessary configuration files during the install. There are some settings you may want to change though, such as enabling 2-finger scrolling. You can do this in the following way:
 
